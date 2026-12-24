@@ -1,4 +1,4 @@
-```txt
+
 User-agent: *
 
 # Allow public pages
@@ -15,4 +15,3 @@ Disallow: /register/
 
 # Sitemap location
 Sitemap: https://frontend-t9dp.vercel.app/sitemap.xml
-```
