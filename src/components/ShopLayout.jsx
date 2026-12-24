@@ -19,7 +19,7 @@ export default function ShopLayout() {
   const [menu, setMenu] = useState(false);
   useEffect(() => { setQ(sp.get("q") || ""); }, [sp]);
 
-  const storeName = settings?.storeName || "MIS Ruhan Enterprise";
+  const storeName = settings?.storeName || "Rohan Food and Consumer";
   const submit = (e) => { e.preventDefault(); nav(`/products${q.trim() ? `?q=${encodeURIComponent(q.trim())}` : ""}`); };
 
   return (

@@ -17,7 +17,7 @@ import {
 
 import ProductCard from "../../components/ProductCard";
 
-const STORE_NAME = "M/s Ruhan Enterprise";
+const STORE_NAME = "M/s Rohan Food and Consumer";
 const WHATSAPP_NUMBER = "23052955679";
 const WHATSAPP_DISPLAY = "+230 5295 5679";
 
