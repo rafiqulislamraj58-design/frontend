@@ -1,0 +1,18 @@
+```txt
+User-agent: *
+
+# Allow public pages
+Allow: /
+
+# Block private and admin pages
+Disallow: /admin/
+Disallow: /account/
+Disallow: /orders/
+Disallow: /cart/
+Disallow: /checkout/
+Disallow: /login/
+Disallow: /register/
+
+# Sitemap location
+Sitemap: https://frontend-t9dp.vercel.app/sitemap.xml
+```
